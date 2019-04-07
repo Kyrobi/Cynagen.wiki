@@ -2,52 +2,52 @@ Here is a list of all the available emotes
 on the server as of Oct 29, 2018.
 ===========================================
 
-:angry:
+: angry :
 
-:blush:
+: blush :
 
-:cat:
+: cat :
 
-:confused:
+: confused :
 
-:cry:
+: cry :
 
-:cute:
+: cute :
 
-:devil:
+: devil :
 
-:drool:
+: drool :
 
-:excited:
+: excited :
 
-:flip:
+: flip :
 
-:glasses:
+: glasses :
 
-:grin:
+: grin :
 
-:happy:
+: happy :
 
-:heart:
+: heart :
 
-:hello:
+: hello :
 
-:hide:
+: hide :
 
-:hug:
+: hug :
 
-:magic:
+: magic :
 
-:music:
+: music :
 
-:punch:
+: punch :
 
-:sad:
+: sad :
 
-:star:
+: star :
 
-:that:
+: that :
 
-:upset:
+: upset :
 
-:wink:
+: wink :
