@@ -1,3 +1,8 @@
 Welcome to the Cynagen wiki!
 
-Using the sidebar located on the right, you can navigate to different pages of the "wiki"
+Below are links you can use to quickly navigate to parks of the wiki.
+
+(Currently redoing the wiki page. Please be patient)
+
+* [Rules](https://github.com/Kyrobi/Cynagen/blob/master/rules.md)
+* [Website](http://cynagen.xyz)
