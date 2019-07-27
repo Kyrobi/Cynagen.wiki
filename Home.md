@@ -1,8 +1,6 @@
-Welcome to the Cynagen wiki!
+Welcome to the Cynagen quick navigation page!
 
 Below are links you can use to quickly navigate to parks of the wiki.
-
-(Currently redoing the wiki page. Please be patient)
 
 # Navigate
 
