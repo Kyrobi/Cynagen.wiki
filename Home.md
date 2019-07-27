@@ -8,3 +8,4 @@ Below are links you can use to quickly navigate to parks of the wiki.
 
 * [Rules](https://github.com/Kyrobi/Cynagen/blob/master/rules.md)
 * [Website](http://cynagen.xyz)
+* [Server Emotes](https://github.com/Kyrobi/Cynagen/blob/master/server-emotes.md)
