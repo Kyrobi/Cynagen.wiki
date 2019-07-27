@@ -7,6 +7,7 @@ Below are links you can use to quickly navigate to parks of the wiki.
 ### General:
 * [Rules](https://github.com/Kyrobi/Cynagen/blob/master/rules.md)
 * [Website](http://cynagen.xyz)
+* [Updates](https://github.com/Kyrobi/Cynagen/blob/master/updates.md)
 
 
 ### Miscellaneous
