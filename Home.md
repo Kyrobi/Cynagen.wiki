@@ -8,9 +8,13 @@ Below are links you can use to quickly navigate to parks of the wiki.
 * [Rules](https://github.com/Kyrobi/Cynagen/blob/master/rules.md)
 * [Website](http://cynagen.xyz)
 * [Updates](https://github.com/Kyrobi/Cynagen/blob/master/updates.md)
+* [Vote](https://topg.org/Minecraft/in-488463)
+* [Ban Appeals, Reports, And Suggestions](https://topg.org/Minecraft/in-488463)
+* [Buy Ranks](https://cynagen.craftingstore.net/)
 
 
 ### Miscellaneous
 * [Server Emotes](https://github.com/Kyrobi/Cynagen/blob/master/server-emotes.md)
 * [Server Map](http://cynagen.xyz:8123/)
 * [Server Bans](http://www.cynagen.xyz/bans/)
+* [Server Discord](https://discordapp.com/invite/B5JW7qp)
