@@ -12,6 +12,8 @@ Below are links you can use to quickly navigate to parks of the wiki.
 * [Ban Appeals, Reports, And Suggestions](https://topg.org/Minecraft/in-488463)
 * [Buy Ranks](https://cynagen.craftingstore.net/)
 
+###Info:
+
 
 ### Miscellaneous
 * [Server Emotes](https://github.com/Kyrobi/Cynagen/blob/master/server-emotes.md)
