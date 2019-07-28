@@ -13,7 +13,9 @@ Below are links you can use to quickly navigate to parks of the wiki.
 * [Buy Ranks](https://cynagen.craftingstore.net/)
 
 ### Info:
-*[How to contribute to wiki](https://github.com/Kyrobi/Cynagen/wiki/Contributing)
+* [How to contribute to wiki](https://github.com/Kyrobi/Cynagen/wiki/Contributing)
+* [FAQ](https://github.com/Kyrobi/Cynagen/blob/master/Files/FAQ.md) (Outdated)
+* [Other Information](https://github.com/Kyrobi/Cynagen/blob/master/Files/OtherInformation.md) (Outdated)
 
 ### Miscellaneous
 * [Server Emotes](https://github.com/Kyrobi/Cynagen/blob/master/server-emotes.md)
