@@ -9,7 +9,7 @@ Below are links you can use to quickly navigate to parks of the wiki.
 * [Website](http://cynagen.xyz)
 * [Updates](https://github.com/Kyrobi/Cynagen/blob/master/updates.md)
 * [Vote](https://topg.org/Minecraft/in-488463)
-* [Ban Appeals, Reports, And Suggestions](https://topg.org/Minecraft/in-488463)
+* [Ban Appeals, Reports, And Suggestions](https://github.com/Kyrobi/Cynagen/issues)
 * [Buy Ranks](https://cynagen.craftingstore.net/)
 
 ### Info:
