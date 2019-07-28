@@ -5,20 +5,20 @@ Below are links you can use to quickly navigate to parks of the wiki.
 # Navigate
 
 ### General:
-* [Rules](https://github.com/Kyrobi/Cynagen/blob/master/rules.md)
+* [Rules](https://github.com/Kyrobi/Cynagen/blob/master/Files/Rules.md)
 * [Website](http://cynagen.xyz)
-* [Updates](https://github.com/Kyrobi/Cynagen/blob/master/updates.md)
+* [Updates](https://github.com/Kyrobi/Cynagen/blob/master/Files/Updates.md)
 * [Vote](https://topg.org/Minecraft/in-488463)
 * [Ban Appeals, Reports, And Suggestions](https://github.com/Kyrobi/Cynagen/issues)
 * [Buy Ranks](https://cynagen.craftingstore.net/)
 
 ### Info:
-* [How to contribute to wiki](https://github.com/Kyrobi/Cynagen/wiki/Contributing)
+* [How to contribute to wiki](https://github.com/Kyrobi/Cynagen/blob/master/Files/Contributing.md)
 * [FAQ](https://github.com/Kyrobi/Cynagen/blob/master/Files/FAQ.md) (Outdated)
 * [Other Information](https://github.com/Kyrobi/Cynagen/blob/master/Files/OtherInformation.md) (Outdated)
 
 ### Miscellaneous
-* [Server Emotes](https://github.com/Kyrobi/Cynagen/blob/master/server-emotes.md)
+* [Server Emotes](https://github.com/Kyrobi/Cynagen/blob/master/Files/server-emotes)
 * [Server Map](http://cynagen.xyz:8123/)
 * [Server Bans](http://www.cynagen.xyz/bans/)
 * [Server Discord](https://discordapp.com/invite/B5JW7qp)
