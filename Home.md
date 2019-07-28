@@ -15,7 +15,7 @@ Below are links you can use to quickly navigate to parks of the wiki.
 
 ### Info:
 * [How to contribute to wiki](https://github.com/Kyrobi/Cynagen/blob/master/Files/Contributing.md)
-* [FAQ](https://github.com/Kyrobi/Cynagen/blob/master/Files/FAQ.md) (Outdated)
+* [FAQ](https://github.com/Kyrobi/Cynagen/blob/master/Files/FAQ.md)
 * [Other Information](https://github.com/Kyrobi/Cynagen/blob/master/Files/OtherInformation.md) (Outdated)
 
 ### Miscellaneous
