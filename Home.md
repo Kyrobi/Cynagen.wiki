@@ -11,7 +11,7 @@ Below are links you can use to quickly navigate to parks of the wiki.
 * [Minor Updates](https://github.com/Kyrobi/Cynagen/blob/master/Files/minor-updates.md)
 * [Vote](https://topg.org/Minecraft/in-488463)
 * [Ban Appeals, Reports, And Suggestions](https://github.com/Kyrobi/Cynagen/issues)
-* [Buy Ranks](https://cynagen.craftingstore.net/)
+* [Buy VIP](https://cynagen.craftingstore.net/)
 * [Server Quirks](https://github.com/Kyrobi/Cynagen/blob/master/Files/Quirks.md)
 
 ### Info:
