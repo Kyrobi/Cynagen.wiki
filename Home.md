@@ -7,8 +7,8 @@ Below are links you can use to quickly navigate to parks of the wiki.
 ### General:
 * [Rules](https://github.com/Kyrobi/Cynagen/blob/master/Files/Rules.md)
 * [Website](http://cynagen.xyz)
-* [Updates](https://github.com/Kyrobi/Cynagen/blob/master/Files/Updates.md)
-* [Minor Updates](https://github.com/Kyrobi/Cynagen/blob/master/Files/minor-updates.md)
+* [Announcements](https://github.com/Kyrobi/Cynagen/blob/master/Files/announcements.md)
+* [Changelogs](https://github.com/Kyrobi/Cynagen/blob/master/Files/changelogs.md)
 * [Vote](https://topg.org/Minecraft/in-488463)
 * [Ban Appeals, Reports, And Suggestions](https://github.com/Kyrobi/Cynagen/issues)
 * [Buy VIP](https://cynagen.craftingstore.net/)
