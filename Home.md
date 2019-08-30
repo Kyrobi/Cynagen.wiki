@@ -25,3 +25,4 @@ Below are links you can use to quickly navigate to parks of the wiki.
 * [Server Emotes](https://github.com/Kyrobi/Cynagen/blob/master/Files/server-emotes)
 * [Server Bans](http://www.cynagen.xyz/bans/)
 * [Server Discord](https://discordapp.com/invite/B5JW7qp)
+* [Server History](https://github.com/Kyrobi/Cynagen/tree/master/Files/History)
