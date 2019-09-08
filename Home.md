@@ -21,7 +21,6 @@ Below are links you can use to quickly navigate to parks of the wiki.
 
 ### Miscellaneous
 * [Server Map](http://cynagen.xyz:8123/)
-* [Server Status](http://cynagen.xyz:8144/server)
 * [Server Emotes](https://github.com/Kyrobi/Cynagen/blob/master/Files/server-emotes)
 * [Server Bans](http://www.cynagen.xyz/bans/)
 * [Server Discord](https://discordapp.com/invite/B5JW7qp)
