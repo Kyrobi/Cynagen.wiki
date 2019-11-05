@@ -25,6 +25,7 @@ Below are links you can use to quickly navigate to parks of the wiki.
 * [Server Bans](http://www.cynagen.xyz/bans/)
 * [Server Discord](https://discordapp.com/invite/B5JW7qp)
 * [Server History](https://github.com/Kyrobi/Cynagen/tree/master/Files/History)
+* [Price Check](https://github.com/Kyrobi/Cynagen/blob/master/Files/Price-check.md)
 
 ### Rule Breaks
 * [People Who Advertised](https://docs.google.com/spreadsheets/d/1giooMeITBBjx9MxbjWsIHgywSFyHt0XxOIKRbBV4soA/edit?usp=sharing)
