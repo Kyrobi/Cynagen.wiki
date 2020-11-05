@@ -20,12 +20,10 @@ Below are links you can use to quickly navigate to parks of the wiki.
 * [Other Information](https://github.com/Kyrobi/Cynagen/blob/master/Files/OtherInformation.md) (Outdated)
 
 ### Miscellaneous
-* [Server Map](http://cynagen.xyz:8123/)
+* [Server Map](http://cynagen.xyz:8046/)
 * [Server Emotes](https://github.com/Kyrobi/Cynagen/blob/master/Files/server-emotes)
-* [Server Bans](http://www.cynagen.xyz/bans/)
 * [Server Discord](https://discordapp.com/invite/B5JW7qp)
 * [Server History](https://github.com/Kyrobi/Cynagen/blob/master/Files/History.md)
-* [Price Check](https://github.com/Kyrobi/Cynagen/blob/master/Files/Price-check.md)
 * [BLOD Welders](https://github.com/Kyrobi/Cynagen/blob/master/Files/BLOD-wielders.md)
 
 ### Rule Breaks
