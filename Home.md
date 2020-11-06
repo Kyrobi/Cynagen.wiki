@@ -20,7 +20,7 @@ Below are links you can use to quickly navigate to parks of the wiki.
 * [Other Information](https://github.com/Kyrobi/Cynagen/blob/master/Files/OtherInformation.md) (Outdated)
 
 ### Miscellaneous
-* [Server Map](http://cynagen.xyz:8046/)
+* [Server Map](http://cynagen.xyz:8123/)
 * [Server Emotes](https://github.com/Kyrobi/Cynagen/blob/master/Files/server-emotes)
 * [Server Discord](https://discordapp.com/invite/B5JW7qp)
 * [Server History](https://github.com/Kyrobi/Cynagen/blob/master/Files/History.md)
