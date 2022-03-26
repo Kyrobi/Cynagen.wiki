@@ -1,28 +1,12 @@
 Information Page for Cynagen
 
-# Navigate
-
-### General:
-* [Rules](https://github.com/Kyrobi/Cynagen/blob/master/Files/Rules.md)
-* [Website](http://cynagen.xyz)
-* [Announcements](https://github.com/Kyrobi/Cynagen/blob/master/Files/announcements.md)
-* [Changelogs](https://github.com/Kyrobi/Cynagen/blob/master/Files/changelogs.md)
-* [Vote](https://topg.org/Minecraft/in-488463)
-* [Ban Appeals, Reports, And Suggestions](https://github.com/Kyrobi/Cynagen/issues)
-* [Buy VIP](https://cynagen.craftingstore.net/)
-* [Server Quirks](https://github.com/Kyrobi/Cynagen/blob/master/Files/Quirks.md)
-
-### Info:
-* [How to contribute to wiki](https://github.com/Kyrobi/Cynagen/blob/master/Files/Contributing.md)
-* [FAQ](https://github.com/Kyrobi/Cynagen/blob/master/Files/FAQ.md)
-* [Other Information](https://github.com/Kyrobi/Cynagen/blob/master/Files/OtherInformation.md) (Outdated)
-
-### Miscellaneous
-* [Server Map](http://cynagen.xyz:8123/)
-* [Server Emotes](https://github.com/Kyrobi/Cynagen/blob/master/Files/server-emotes)
-* [Server Discord](https://discordapp.com/invite/B5JW7qp)
-* [Server History](https://github.com/Kyrobi/Cynagen/blob/master/Files/History.md)
-* [BLOD Welders](https://github.com/Kyrobi/Cynagen/blob/master/Files/BLOD-wielders.md)
-
-### Rule Breaks
-* [People Who Advertised](https://docs.google.com/spreadsheets/d/1giooMeITBBjx9MxbjWsIHgywSFyHt0XxOIKRbBV4soA/edit?usp=sharing)
+### Information:
+* [Claim Flags](https://github.com/Kyrobi/Cynagen/blob/master/Information/Claim_Flags.md)
+* [First 1000 Players](https://github.com/Kyrobi/Cynagen/blob/master/Information/First_1000_Players.md)
+* [Roles / Ranks](https://github.com/Kyrobi/Cynagen/blob/master/Information/Roles_And_Ranks.md)
+* [Useful Links](https://github.com/Kyrobi/Cynagen/blob/master/Information/Useful_Links.md)
+* [Server Emotes](https://github.com/Kyrobi/Cynagen/blob/master/Information/Server_Emotes.md)
+* [Rules](https://github.com/Kyrobi/Cynagen/blob/master/Information/Rules.md)
+* [History](https://github.com/Kyrobi/Cynagen/blob/master/Information/History.md)
+* [Other Info](https://github.com/Kyrobi/Cynagen/blob/master/Information/Other_Info.md)
+* [BLOD Wielders](https://github.com/Kyrobi/Cynagen/blob/master/Information/BLOD_Wielders.md)
