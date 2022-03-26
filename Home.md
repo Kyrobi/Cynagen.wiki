@@ -1,6 +1,4 @@
-Welcome to the Cynagen quick navigation page!
-
-Below are links you can use to quickly navigate to parks of the wiki.
+Information Page for Cynagen
 
 # Navigate
 
