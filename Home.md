@@ -10,3 +10,4 @@ Information Page for Cynagen
 * [History](https://github.com/Kyrobi/Cynagen/blob/master/Information/History.md)
 * [Other Info](https://github.com/Kyrobi/Cynagen/blob/master/Information/Other_Info.md)
 * [BLOD Wielders](https://github.com/Kyrobi/Cynagen/blob/master/Information/BLOD_Wielders.md)
+* [Entity Cap](https://www.toptal.com/developers/hastebin/atobadopob.yaml)
