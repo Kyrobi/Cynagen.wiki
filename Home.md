@@ -11,3 +11,4 @@ Information Page for Cynagen
 * [Other Info](https://github.com/Kyrobi/Cynagen/blob/master/Information/Other_Info.md)
 * [BLOD Wielders](https://github.com/Kyrobi/Cynagen/blob/master/Information/BLOD_Wielders.md)
 * [Entity Limit](https://docs.google.com/document/d/1qnzmvj3kXguTSwqNtCvLjKJHozM7IjkGpRMUA0v5pMI/edit?usp=sharing)
+* [Server Configuration](https://github.com/Kyrobi/Cynagen/blob/master/Information/Server_Configuration.md)
